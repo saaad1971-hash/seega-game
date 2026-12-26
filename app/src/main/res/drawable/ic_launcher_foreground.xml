@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer brass border -->
+    <path
+        android:fillColor="#4A301F"
+        android:strokeColor="#D49A3A"
+        android:strokeWidth="2.5"
+        android:pathData="M30,24h48a6,6 0 0,1 6,6v48a6,6 0 0,1 -6,6h-48a6,6 0 0,1 -6,-6v-48a6,6 0 0,1 6,-6z" />
+    <!-- Sandstone 3x3 cells -->
+    <path android:fillColor="#DEC296" android:pathData="M30,30h14v14h-14z" />
+    <path android:fillColor="#D4B585" android:pathData="M47,30h14v14h-14z" />
+    <path android:fillColor="#DEC296" android:pathData="M64,30h14v14h-14z" />
+    <path android:fillColor="#D4B585" android:pathData="M30,47h14v14h-14z" />
+    <path android:fillColor="#E5CD9F" android:pathData="M47,47h14v14h-14z" />
+    <path android:fillColor="#D4B585" android:pathData="M64,47h14v14h-14z" />
+    <path android:fillColor="#DEC296" android:pathData="M30,64h14v14h-14z" />
+    <path android:fillColor="#D4B585" android:pathData="M47,64h14v14h-14z" />
+    <path android:fillColor="#DEC296" android:pathData="M64,64h14v14h-14z" />
+    <!-- Ivory pieces (Player) -->
+    <path
+        android:fillColor="#FAF0DD"
+        android:strokeColor="#B8832A"
+        android:strokeWidth="1.2"
+        android:pathData="M37,32a5,5 0 1,0 0,10a5,5 0 1,0 0,-10z" />
+    <path
+        android:fillColor="#FAF0DD"
+        android:strokeColor="#B8832A"
+        android:strokeWidth="1.2"
+        android:pathData="M54,49a5,5 0 1,0 0,10a5,5 0 1,0 0,-10z" />
+    <path
+        android:fillColor="#FAF0DD"
+        android:strokeColor="#B8832A"
+        android:strokeWidth="1.2"
+        android:pathData="M71,66a5,5 0 1,0 0,10a5,5 0 1,0 0,-10z" />
+    <!-- Obsidian pieces (AI) -->
+    <path
+        android:fillColor="#26211F"
+        android:strokeColor="#A68B66"
+        android:strokeWidth="1.2"
+        android:pathData="M71,32a5,5 0 1,0 0,10a5,5 0 1,0 0,-10z" />
+    <path
+        android:fillColor="#26211F"
+        android:strokeColor="#A68B66"
+        android:strokeWidth="1.2"
+        android:pathData="M37,66a5,5 0 1,0 0,10a5,5 0 1,0 0,-10z" />
+</vector>

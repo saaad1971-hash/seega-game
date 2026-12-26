@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">السيجة 3×3</string>
+    <string name="app_subtitle">النسخة المبسّطة • ضد الذكاء الاصطناعي</string>
+    <string name="player_you">أنت</string>
+    <string name="player_ai">الكمبيوتر</string>
+    <string name="draws_label">تعادل</string>
+
+    <string name="phase_placement">مرحلة الوضع</string>
+    <string name="phase_movement">مرحلة الحركة</string>
+    <string name="phase_over">انتهت الجولة</string>
+
+    <string name="status_place_you">دورك — اضغط على مربع فارغ لوضع قطعة</string>
+    <string name="status_place_no_win_hint">دورك — ضع قطعة (لا يُسمح بصف 3 الآن)</string>
+    <string name="status_select_piece">دورك — اختر إحدى قطعك لتحريكها</string>
+    <string name="status_select_dest">اختر مربعاً مجاوراً مضاءً للتحريك إليه</string>
+    <string name="status_ai_thinking">الكمبيوتر يفكّر…</string>
+    <string name="status_you_win">مبروك! لقد فزت بالجولة</string>
+    <string name="status_ai_win">فاز الكمبيوتر — حاول مرة أخرى!</string>
+    <string name="status_draw_repeat">تعادل — تكررت نفس الوضعية 3 مرات</string>
+    <string name="status_draw_blocked">تعادل — لا توجد نقلة متاحة</string>
+    <string name="status_draw_limit">تعادل — وصلت الجولة لحدّها الأقصى</string>
+
+    <string name="diff_easy">سهل</string>
+    <string name="diff_medium">متوسط</string>
+    <string name="diff_hard">صعب</string>
+
+    <string name="btn_undo">تراجع</string>
+    <string name="btn_new_game">جولة جديدة</string>
+    <string name="btn_close">إغلاق</string>
+    <string name="btn_reset_scores">تصفير النتائج</string>
+
+    <string name="cd_sound">تبديل الصوت</string>
+    <string name="cd_settings">القواعد والإعدادات</string>
+    <string name="cd_restart">إعادة الجولة</string>
+
+    <string name="dialog_title_settings">القواعد والإعدادات</string>
+    <string name="rules_heading">طريقة اللعب</string>
+    <string name="rules_body">• يملك كل لاعب 3 قطع على رقعة 3×3 مربعات.\n• المرحلة الأولى (الوضع): يضع كل لاعب قطعة بالتناوب في أي مربع فارغ حتى توضع القطع الست.\n• المرحلة الثانية (الحركة): يحرّك كل لاعب قطعة واحدة إلى مربع فارغ مجاور (أفقي أو عمودي، أو قطري عبر المركز إذا فُعّل الخيار).\n• الفوز: أول من يرتب 3 من قطعه في خط واحد (أفقي أو عمودي أو قطري).</string>
+
+    <string name="setting_diagonal">الحركة القطرية عبر المركز</string>
+    <string name="setting_win_placement">الفوز متاح أثناء مرحلة الوضع</string>
+    <string name="setting_ai_starts">الكمبيوتر يبدأ اللعب أولاً</string>
+    <string name="setting_sound">المؤثرات الصوتية</string>
+    <string name="setting_haptics">الاهتزاز اللمسي</string>
+    <string name="scores_reset_toast">تم تصفير سجل النتائج</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warm Desert Wood & Carved Brass Palette -->
+    <color name="bg_deep">#1B130E</color>
+    <color name="bg_card">#291D16</color>
+    <color name="bg_card_elevated">#33241B</color>
+    <color name="border_warm">#4B3729</color>
+    <color name="accent_gold">#D49A3A</color>
+    <color name="accent_gold_soft">#33D49A3A</color>
+    <color name="accent_teal">#3BA58A</color>
+    <color name="text_primary">#F3E6D0</color>
+    <color name="text_secondary">#B8A389</color>
+    <color name="text_on_gold">#1B130E</color>
+    <color name="stone_ivory">#F2E5CB</color>
+    <color name="stone_obsidian">#252220</color>
+</resources>
