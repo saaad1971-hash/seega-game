@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">السيجة 3×3</string>
-    <string name="app_subtitle">النسخة المبسّطة • ضد الذكاء الاصطناعي</string>
+    <string name="app_name">لعبة السيجه</string>
+    <string name="app_subtitle">السيجة 3×3 • ضد الذكاء الاصطناعي</string>
     <string name="player_you">أنت</string>
     <string name="player_ai">الكمبيوتر</string>
     <string name="draws_label">تعادل</string>
